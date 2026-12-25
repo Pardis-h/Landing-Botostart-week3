@@ -23,7 +23,7 @@
     font-weight: 600;
     font-style: SemiBold;
     font-size: 24px;
-    color: #282828;
+    color: var(--text-color);
     text-align: right;
 }
 .main .container .wrapper section.instructor .instructor-teacher .instructor-teacher-wrapper p {
@@ -32,7 +32,7 @@
     font-size: clamp(16px, 2vw, 20px);
 
     text-align: right;
-    color: #282828;
+    color: var(--text-color);
 }
 
 .main .container .wrapper section.instructor .instructor-teacher .instructor-teacher-wrapper article {
@@ -46,7 +46,7 @@
     line-height: 45px;
     letter-spacing: 0%;
 
-    color: #282828;
+    color: var(--text-color);
 }
 /* Resposiveness on Mobile */
 @media (max-width: 1024px) {

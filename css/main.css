@@ -1,7 +1,13 @@
 /* main Css */
-
+:root {
+    --primary-color: #8a6ef8;
+    --primary-dark: #6308fd;
+    --text-color: #282828;
+    --white: #ffffff;
+    --container-max-width: 1800px;
+}
 .main {
-    background-color: #ffffff;
+    background-color: var(--white);
     padding: 8.375rem 5.25rem 4.625rem;
     max-width: 100vw;
     min-height: 100vh;

@@ -30,13 +30,13 @@
     font-style: SemiBold;
     font-size: 20px;
     text-align: right;
-    color: #282828;
+    color: var(--text-color);
 }
 
 .main .container .wrapper section.mentoring-team .mentoring-team-list .mentoring-team-card img {
     width: 124px;
 }
-.main .container .wrapper section.mentoring-team .mentoring-team-list .mentoring-team-card.center  img{
+.main .container .wrapper section.mentoring-team .mentoring-team-list .mentoring-team-card.center img {
     width: 180px;
 }
 /* Resposiveness on Mobile */

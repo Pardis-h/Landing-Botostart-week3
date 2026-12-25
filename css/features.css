@@ -7,7 +7,7 @@
     margin-top: 32px;
 }
 .main .container .wrapper section.features .features-list .features-card {
-    background-color: #ffffff;
+    background-color: var(--white);
     box-shadow: 0px 0px 22px 10px #e4a4ff29;
     border-radius: 16px;
     padding: 12px 8px 8px;
@@ -24,10 +24,10 @@
     font-style: Bold;
     font-size: 14px;
     text-align: right;
-    color: #282828;
+    color: var(--text-color);
 }
 .main .container .wrapper section.features .features-list .features-card p {
-    color: #282828e5;
+    color: var(--text-color) e5;
     font-size: 13px;
 
     text-align: justify;

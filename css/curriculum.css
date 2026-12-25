@@ -1,7 +1,7 @@
 /* Conatiner Wrapper Section curriculum Css */
 
 .main .container .wrapper section.curriculum .curriculum-wrapper {
-    background-color: #8a6ef8;
+    background-color: var(--primary-color);
     box-shadow: 0px 0px 10px 0px #00000014;
     padding: 30px 50px;
     border-radius: 25px;
@@ -15,7 +15,7 @@
     align-items: center;
 }
 .main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-header h2 {
-    color: #ffffff;
+    color: var(--white);
     font-family: Vazirmatn;
     font-weight: 600;
     font-style: SemiBold;
@@ -29,7 +29,7 @@
     gap: 16px;
 }
 .main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-list details {
-    background-color: #ffffff;
+    background-color: var(--white);
     border-radius: 25px;
     padding: 16px;
 }
@@ -46,10 +46,10 @@
     font-size: clamp(18px, 1.5vw + 10px, 22px);
 
     text-align: right;
-    color: #282828e5;
+    color: var(--text-color) e5;
 }
 .main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-list details[open] summary h6 {
-    color: #8a6ef8;
+    color: var(--primary-color);
 }
 .main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-list details summary img {
     transform: rotate(180deg);
@@ -69,7 +69,7 @@
 .main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-list details ul,
 .main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-list details ul li {
     list-style: disc;
-    color: #282828cc;
+    color: var(--text-color) cc;
     font-family: "Vazirmatn", serif;
     font-weight: 500;
     font-style: Medium;

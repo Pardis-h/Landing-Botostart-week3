@@ -1,7 +1,7 @@
 /* Container Section */
 .main .container {
     margin-top: 64px;
-    max-width: 1800px;
+    max-width: var(--container-max-width);
     width: 100%;
     display: flex;
     justify-content: space-between;

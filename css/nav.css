@@ -8,10 +8,10 @@
     -ms-overflow-style: none;
     border-radius: 20px;
     padding: 12px 20px;
-    background-color: #ffffff;
+    background-color: var(--white);
     z-index: 100;
-    /* border: 1px dashed #6308fd33; */
-    /* stroke-dasharray: 8 8; */
+    scroll-margin-top: 85px;
+
 }
 
 .main .container .wrapper nav::-webkit-scrollbar {
@@ -33,7 +33,7 @@
     gap: 90px;
 }
 .main .container .wrapper nav ul li a {
-    color: #282828;
+    color: var(--text-color);
     font-family: "Vazirmatn", serif;
     font-size: clamp(16px, 1.5vw + 10px, 22px);
     text-align: right;

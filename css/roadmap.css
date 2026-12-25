@@ -1,7 +1,7 @@
 /* Conatiner Wrapper Section RoadMap Css */
 
 .main .container .wrapper section.roadmap .roadmap-wrapper {
-    background-color: #ffffff;
+    background-color: var(--white);
     box-shadow: 0px 0px 10px 0px #00000014;
     border-radius: 20px;
     padding: 30px;
@@ -61,7 +61,7 @@
     color: #e26715;
 }
 #roadmap .roadmap_section div article h5#next {
-    color: #282828;
+    color: var(--text-color);
 }
 #roadmap .roadmap_section div article h5#js {
     color: #e7c407;
@@ -73,12 +73,11 @@
     color: #e23c16;
 }
 #roadmap .roadmap_section div article p {
-    font-family: Yekan Bakh;
     font-size: 12px;
     font-weight: 300;
     line-height: 18.6px;
     text-align: center;
-    color: #282828e5;
+    color: var(--text-color) e5;
 }
 #roadmap .roadmap_section div article img {
     z-index: 10;
