@@ -1,0 +1,56 @@
+/* Conatiner Wrapper Section */
+.main .container .wrapper {
+    width: 70%;
+    margin-top: 48px;
+    display: flex;
+    flex-direction: column;
+    /* gap: 84px; */
+}
+.main .container .wrapper section {
+    /* padding-top: 82px; */
+    padding-top: clamp(58px, 1.5vw + 10px, 62px);
+    padding-bottom: clamp(10px, 1.5vw + 10px, 20px);
+    padding-left: 30px;
+    padding-right: 30px;
+    display: flex;
+    gap: 12px;
+    flex-direction: column;
+}
+.main .container .wrapper section h2 {
+    font-size: clamp(20px, 1.5vw + 10px, 28px);
+    font-weight: 700;
+    font-style: Bold;
+    color: #282828;
+    text-align: right;
+    text-shadow: 0px 4px 4px #00000040;
+}
+.main .container .wrapper section h2.text-center {
+    text-align: center;
+}
+.main .container .wrapper section h2 span {
+    color: #8a6ef8;
+}
+.main .container .wrapper section article {
+    font-size: clamp(15px, 1.5vw + 10px, 20px);
+    font-family: "Vazirmatn", serif;
+    text-align: justify;
+    font-style: normal;
+    font-weight: 400;
+    color: #282828;
+}
+
+/* Resposiveness on Desktop */
+@media (max-width: 1520px) {
+    /* Conatiner Wrapper Section */
+    .main .container .wrapper {
+        width: 62%;
+    }
+}
+
+/* Resposiveness on Mobile */
+@media (max-width: 1024px) {
+    /* Conatiner Wrapper Section */
+    .main .container .wrapper {
+        width: 100%;
+    }
+}

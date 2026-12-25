@@ -1,0 +1,49 @@
+/* Conatiner Wrapper Section Mentoring Css */
+.main .container .wrapper section.mentoring-team .mentoring-team-wrapper {
+    width: 100%;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.main .container .wrapper section.mentoring-team .mentoring-team-wrapper::-webkit-scrollbar {
+    display: none;
+}
+.main .container .wrapper section.mentoring-team .mentoring-team-list {
+    width: fit-content;
+    display: flex;
+    gap: 32px;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding-top: 20px;
+}
+.main .container .wrapper section.mentoring-team .mentoring-team-list .mentoring-team-card {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    align-items: center;
+    text-shadow: 0px 4px 4px #00000040;
+}
+.main .container .wrapper section.mentoring-team .mentoring-team-list .mentoring-team-card h5 {
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 20px;
+    text-align: right;
+    color: #282828;
+}
+
+.main .container .wrapper section.mentoring-team .mentoring-team-list .mentoring-team-card img {
+    width: 124px;
+}
+.main .container .wrapper section.mentoring-team .mentoring-team-list .mentoring-team-card.center  img{
+    width: 180px;
+}
+/* Resposiveness on Mobile */
+@media (max-width: 1024px) {
+    /* Conatiner Wrapper Section Mentoring Css */
+    .main .container .wrapper section.mentoring-team .roadmap-wrapper .mentoring-team-card {
+        box-shadow: none;
+        padding: 0;
+    }
+}

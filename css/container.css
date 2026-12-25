@@ -1,0 +1,19 @@
+/* Container Section */
+.main .container {
+    margin-top: 64px;
+    max-width: 1800px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 30px;
+}
+
+/* Resposiveness on Mobile */
+@media (max-width: 1024px) {
+    /* Container Section */
+    .main .container {
+        margin-top: 0;
+        flex-direction: row-reverse;
+    }
+}

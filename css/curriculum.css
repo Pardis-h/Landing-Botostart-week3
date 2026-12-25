@@ -1,0 +1,105 @@
+/* Conatiner Wrapper Section curriculum Css */
+
+.main .container .wrapper section.curriculum .curriculum-wrapper {
+    background-color: #8a6ef8;
+    box-shadow: 0px 0px 10px 0px #00000014;
+    padding: 30px 50px;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-header {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+.main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-header h2 {
+    color: #ffffff;
+    font-family: Vazirmatn;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-family: "Vazirmatn", serif;
+    font-size: clamp(20px, 1.5vw + 10px, 28px);
+    text-shadow: none;
+}
+.main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-list details {
+    background-color: #ffffff;
+    border-radius: 25px;
+    padding: 16px;
+}
+.main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-list details summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+.main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-list details summary h6 {
+    font-family: "Vazirmatn", serif;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: clamp(18px, 1.5vw + 10px, 22px);
+
+    text-align: right;
+    color: #282828e5;
+}
+.main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-list details[open] summary h6 {
+    color: #8a6ef8;
+}
+.main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-list details summary img {
+    transform: rotate(180deg);
+    transition: transform 300ms ease;
+}
+.main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-list details[open] summary img {
+    transform: rotate(0deg);
+
+    transition: transform 300ms ease;
+}
+.main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-list details summary::marker {
+    display: none !important;
+}
+.main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-list details ul {
+    padding: 20px 24px 0;
+}
+.main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-list details ul,
+.main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-list details ul li {
+    list-style: disc;
+    color: #282828cc;
+    font-family: "Vazirmatn", serif;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: clamp(14px, 1.5vw + 10px, 16px);
+    text-align: right;
+}
+
+/* Resposiveness on Mobile */
+@media (max-width: 1024px) {
+    /* Conatiner Wrapper Section curriculum Css */
+    .main .container .wrapper section.curriculum {
+        padding: 0;
+        gap: 20px;
+    }
+    .main .container .wrapper section.curriculum .curriculum-wrapper {
+        box-shadow: none;
+        border-radius: 0;
+        padding: 12px 20px;
+    }
+    .main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-list details ul,
+    .main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-list details ul li {
+        font-weight: 400;
+    }
+    .main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-list details summary h6 {
+        font-weight: 500;
+    }
+    .main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-header img {
+        width: 24px;
+    }
+    .main .container .wrapper section.curriculum .curriculum-wrapper .curriculum-list details summary img {
+        width: 16px;
+    }
+}

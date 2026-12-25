@@ -1,0 +1,73 @@
+/* Container - wrapper - Nav list */
+.main .container .wrapper nav {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    overflow-y: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    border-radius: 20px;
+    padding: 12px 20px;
+    background-color: #ffffff;
+    z-index: 100;
+    /* border: 1px dashed #6308fd33; */
+    /* stroke-dasharray: 8 8; */
+}
+
+.main .container .wrapper nav::-webkit-scrollbar {
+    display: none;
+}
+.main .container .wrapper nav .border-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    min-width: max-content;
+    height: 100%;
+    pointer-events: none;
+}
+.main .container .wrapper nav ul {
+    display: flex;
+    width: fit-content;
+    justify-content: space-between;
+    align-items: center;
+    gap: 90px;
+}
+.main .container .wrapper nav ul li a {
+    color: #282828;
+    font-family: "Vazirmatn", serif;
+    font-size: clamp(16px, 1.5vw + 10px, 22px);
+    text-align: right;
+    white-space: nowrap;
+}
+.main .container .wrapper nav ul li a:hover {
+    color: #7c3aed;
+
+    transition: all 400ms ease-in-out;
+}
+
+.main .container .wrapper nav ul li a.active {
+    color: #7c3aed;
+    font-weight: 500;
+    font-style: Medium;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: 7%;
+    text-underline-offset: 12px;
+}
+
+/* Resposiveness on Mobile */
+@media (max-width: 1024px) {
+    /* Container - wrapper - Nav list */
+    .main .container .wrapper nav {
+        width: 100%;
+        border-radius: 0;
+        padding: 12px 30px;
+    }
+
+    .main .container .wrapper nav .border-svg .border-rect {
+        rx: 0;
+    }
+    .main .container .wrapper nav ul {
+        gap: 40px;
+    }
+}

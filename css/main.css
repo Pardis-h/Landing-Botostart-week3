@@ -1,0 +1,27 @@
+/* main Css */
+
+.main {
+    background-color: #ffffff;
+    padding: 8.375rem 5.25rem 4.625rem;
+    max-width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 96px;
+}
+/* Resposiveness on Tablet */
+@media (max-width: 1520px) {
+    /* main Css */
+    .main {
+        padding: 7.875rem 2rem 5.75rem;
+        gap: 55px;
+    }
+}
+/* Resposiveness on Mobile */
+@media (max-width: 1024px) {
+    /* main Css */
+    .main {
+        padding: 7.875rem 0 5.75rem;
+        /* gap: 55px; */
+    }
+}

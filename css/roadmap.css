@@ -1,0 +1,155 @@
+/* Conatiner Wrapper Section RoadMap Css */
+
+.main .container .wrapper section.roadmap .roadmap-wrapper {
+    background-color: #ffffff;
+    box-shadow: 0px 0px 10px 0px #00000014;
+    border-radius: 20px;
+    padding: 30px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 80px;
+}
+
+#roadmap .roadmap_section > img {
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: auto;
+    width: fit-content;
+    height: auto;
+    z-index: 2;
+    max-width: 100%;
+}
+#roadmap .roadmap_section > div:last-child {
+    position: relative;
+    bottom: 80px;
+}
+#roadmap .roadmap_section > div {
+    display: flex;
+    justify-content: center;
+    gap: 134px;
+}
+#roadmap .roadmap_section div article {
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    justify-content: center;
+    align-items: center;
+}
+#roadmap .roadmap_section div article div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+}
+#roadmap .roadmap_section div article h5 {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24.8px;
+    text-align: center;
+    margin-top: 26px;
+    z-index: 10;
+    position: relative;
+    width: fit-content;
+}
+#roadmap .roadmap_section div article h5#html {
+    color: #e26715;
+}
+#roadmap .roadmap_section div article h5#next {
+    color: #282828;
+}
+#roadmap .roadmap_section div article h5#js {
+    color: #e7c407;
+}
+#roadmap .roadmap_section div article h5#react {
+    color: #167cce;
+}
+#roadmap .roadmap_section div article h5#git {
+    color: #e23c16;
+}
+#roadmap .roadmap_section div article p {
+    font-family: Yekan Bakh;
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 18.6px;
+    text-align: center;
+    color: #282828e5;
+}
+#roadmap .roadmap_section div article img {
+    z-index: 10;
+    position: relative;
+}
+.mobile-see {
+    display: none !important;
+}
+/* Resposiveness  */
+@media (max-width: 1520px) {
+    /* Conatiner Wrapper Section RoadMap Css */
+    .desktop-see {
+        display: none !important;
+    }
+    .mobile-see {
+        display: flex !important;
+    }
+    .main .container .wrapper section.roadmap .roadmap-wrapper {
+        box-shadow: none;
+        padding: 0;
+        width: fit-content;
+        margin: 0 auto;
+    }
+    #roadmap .roadmap_section {
+        display: flex;
+        flex-direction: column;
+        gap: 80px;
+    }
+    #roadmap .roadmap_section > img {
+        rotate: -90deg;
+        top: 11%;
+        left: -8%;
+        height: 60px;
+        width: 100%;
+        min-width: 650px;
+        top: 13%;
+        right: -25%;
+    }
+    #roadmap .roadmap_section div {
+        flex-direction: column;
+        gap: 80px;
+        height: 100%;
+        justify-content: space-between;
+    }
+
+    #roadmap .roadmap_section div article,
+    .mobile-see {
+        display: flex;
+        flex-direction: row-reverse;
+        justify-content: center;
+        align-items: center;
+        width: fit-content;
+        gap: 20px;
+    }
+    #roadmap .roadmap_section div article div {
+        max-width: 200px;
+        gap: 8px;
+    }
+    #roadmap .roadmap_section > div:last-child {
+        bottom: 0;
+    }
+    #roadmap .roadmap_section div article h5 {
+        margin-top: 0;
+    }
+
+    #roadmap .roadmap_section div article:nth-child(even) {
+        position: relative;
+        left: -25px;
+    }
+    #roadmap .roadmap_section div article:nth-child(odd) {
+        position: relative;
+        left: 25px;
+    }
+}

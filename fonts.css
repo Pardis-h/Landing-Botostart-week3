@@ -1,0 +1,84 @@
+/* Vazirmatn */
+@import url("https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap");
+
+/* Yekan Bakh */
+@font-face {
+    font-family: "yekanBakh";
+    src: url("./fonts/YekanBakhHairline.eot"),
+    url("./fonts/YekanBakhHairline.ttf") format("truetype"),
+    url("./fonts/YekanBakhHairline.woff") format("woff");
+    font-weight: 100;
+    font-style: normal;
+}
+@font-face {
+    font-family: "yekanBakh";
+    src: url("./fonts/YekanBakhThin.eot"),
+    url("./fonts/YekanBakhThin.ttf") format("truetype"),
+    url("./fonts/YekanBakhThin.woff") format("woff");
+    font-weight: 200;
+    font-style: normal;
+}
+@font-face {
+    font-family: "yekanBakh";
+    src: url("./fonts/YekanBakhLight.eot"),
+    url("./fonts/YekanBakhLight.ttf") format("truetype"),
+    url("./fonts/YekanBakhLight.woff") format("woff");
+    font-weight: 300;
+    font-style: normal;
+}
+@font-face {
+    font-family: "yekanBakh";
+    src: url("./fonts/YekanBakhRegular.eot"),
+    url("./fonts/YekanBakhRegular.ttf") format("truetype"),
+    url("./fonts/YekanBakhRegular.woff") format("woff");
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: "yekanBakh";
+    src: url("./fonts/YekanBakhRegular.eot"),
+    url("./fonts/YekanBakhRegular.ttf") format("truetype"),
+    url("./fonts/YekanBakhRegular.woff") format("woff");
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "yekanBakh";
+    src: url("./fonts/YekanBakhMedium.eot"),
+    url("./fonts/YekanBakhMedium.ttf") format("truetype"),
+    url("./fonts/YekanBakhMedium.woff") format("woff");
+    font-weight: 500;
+    font-style: normal;
+}
+@font-face {
+    font-family: "yekanBakh";
+    src: url("./fonts/YekanBakhBold.eot"),
+    url("./fonts/YekanBakhBold.ttf") format("truetype"),
+    url("./fonts/YekanBakhBold.woff") format("woff");
+    font-weight: 700;
+    font-style: normal;
+}
+@font-face {
+    font-family: "yekanBakh";
+    src: url("./fonts/YekanBakhBold.eot"),
+    url("./fonts/YekanBakhBold.ttf") format("truetype"),
+    url("./fonts/YekanBakhBold.woff") format("woff");
+    font-weight: bold;
+    font-style: normal;
+}
+@font-face {
+    font-family: "yekanBakh";
+    src: url("./fonts/YekanBakhHeavy.eot"),
+    url("./fonts/YekanBakhHeavy.ttf") format("truetype"),
+    url("./fonts/YekanBakhHeavy.woff") format("woff");
+    font-weight: 800;
+    font-style: normal;
+}
+@font-face {
+    font-family: "yekanBakh";
+    src: url("./fonts/YekanBakhFat.eot"),
+    url("./fonts/YekanBakhFat.ttf") format("truetype"),
+    url("./fonts/YekanBakhFat.woff") format("woff");
+    font-weight: 900;
+    font-style: normal;
+}

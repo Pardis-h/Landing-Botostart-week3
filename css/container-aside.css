@@ -1,0 +1,137 @@
+/* Conatiner Aside Section */
+.main .container aside {
+    width: 30%;
+        z-index: 100;
+
+}
+.main .container aside .register-card {
+    position: sticky;
+    width: 75%;
+    top: 40px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    box-shadow: 0px 0px 53px 37px #e6ddec40;
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 27px;
+    z-index: 100;
+}
+.main .container aside .register-card .register-card-title {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    text-align: center;
+}
+.main .container aside .register-card .register-card-cost {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 27px;
+}
+.main .container aside .register-card .register-card-cost .register-card-cost-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    /* font-size: 18px; */
+    font-size: clamp(12px, 1.5vw + 10px, 18px);
+
+    color: #00000099;
+}
+.main .container aside .register-card .register-card-cost .register-card-cost-item .off {
+    text-decoration: line-through;
+    font-weight: 700;
+    font-style: Bold;
+    color: #00000059;
+}
+.main .container aside .register-card .register-card-cost-item.register-card-festival {
+    font-weight: 600;
+    font-style: SemiBold;
+    color: #282828;
+}
+.main .container aside .register-card .register-card-cost-item.register-card-festival span {
+    font-weight: 600;
+    font-style: SemiBold;
+    color: #6308fd;
+}
+.main .container aside .register-card .register-card-cta {
+    background-color: #8a6ef8;
+    box-shadow: 0px 0px 5.9px 0px #6308fd80 inset;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: clamp(13px, 1.5vw + 10px, 18px);
+    display: block;
+    width: 100%;
+    border-radius: 10px;
+    text-align: center;
+    color: #ffffff;
+    padding: 8px;
+}
+
+.main .container aside .register-card .register-card-cta .mobile-text {
+    display: none;
+}
+/* Resposiveness on Desktop */
+@media (max-width: 1520px) {
+    /* Conatiner Aside Section */
+    .main .container aside {
+        width: 38%;
+    }
+    .main .container aside .register-card {
+        width: 75%;
+    }
+}
+/* Resposiveness on Tablet */
+@media (max-width: 1280px) {
+    /* Conatiner Aside Section */
+
+    .main .container aside .register-card {
+        width: 98%;
+    }
+}
+/* Resposiveness on Mobile */
+@media (max-width: 1024px) {
+    /* Conatiner Aside Section */
+
+    .main .container aside {
+        /* display: none; */
+        position: fixed;
+        bottom: -1px;
+        top: unset;
+        width: 100%;
+    }
+    .main .container aside .register-card {
+        width: 100%;
+
+        box-shadow: 1px 0px 4px 0px #00000029;
+        border-radius: 0;
+        padding: 12px 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        flex-direction: row;
+    }
+    .main .container aside .register-card .register-card-cost {
+        gap: 12px;
+    }
+    .main .container aside .register-card .register-card-title {
+        display: none;
+    }
+
+    .main .container aside .register-card .register-card-cta {
+        width: 40%;
+    }
+    .main .container aside .register-card .register-card-cta .desktop-text {
+        display: none;
+    }
+
+    .main .container aside .register-card .register-card-cta .mobile-text {
+        display: inline;
+    }
+}
